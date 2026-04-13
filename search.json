@@ -1,0 +1,107 @@
+[
+  {
+    "objectID": "shinylive.html",
+    "href": "shinylive.html",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "Shinylive is a newer way to run Shiny applications directly in a web browser without needing a server. Instead of relying on R running somewhere in the background, everything is handled on the client side using WebAssembly. This means the app can run entirely in the user’s browser.\nIn simpler terms, Shinylive allows you to take a Shiny app and turn it into something that behaves more like a regular website. There is no need to host it on a server or worry about backend setup, which makes it much easier to share and distribute."
+  },
+  {
+    "objectID": "shinylive.html#prompt-what-is-shinylive",
+    "href": "shinylive.html#prompt-what-is-shinylive",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "Shinylive is a newer way to run Shiny applications directly in a web browser without needing a server. Instead of relying on R running somewhere in the background, everything is handled on the client side using WebAssembly. This means the app can run entirely in the user’s browser.\nIn simpler terms, Shinylive allows you to take a Shiny app and turn it into something that behaves more like a regular website. There is no need to host it on a server or worry about backend setup, which makes it much easier to share and distribute."
+  },
+  {
+    "objectID": "shinylive.html#prompt-how-is-shinylive-different-from-traditional-shiny-apps",
+    "href": "shinylive.html#prompt-how-is-shinylive-different-from-traditional-shiny-apps",
+    "title": "Essay on Shinylive",
+    "section": "Prompt: How is Shinylive different from traditional Shiny apps?",
+    "text": "Prompt: How is Shinylive different from traditional Shiny apps?\n\nResponse\nThe main difference between Shinylive and traditional Shiny apps comes down to where the app is running.\nWith traditional Shiny, the app runs on a server. When a user interacts with it, their inputs are sent to the server, processed in R, and then sent back to the browser. This requires hosting, server management, and can become slower depending on traffic.\nShinylive removes that dependency. Instead, the app runs fully in the browser, meaning there is no communication with a server after the page loads. This makes it faster to load, easier to share, and more flexible for simple use cases."
+  },
+  {
+    "objectID": "shinylive.html#prompt-what-are-the-advantages-and-disadvantages-of-shinylive",
+    "href": "shinylive.html#prompt-what-are-the-advantages-and-disadvantages-of-shinylive",
+    "title": "Essay on Shinylive",
+    "section": "Prompt: What are the advantages and disadvantages of Shinylive?",
+    "text": "Prompt: What are the advantages and disadvantages of Shinylive?\n\nResponse\nOne of the biggest advantages of Shinylive is simplicity. Since it does not require a server, it is much easier to deploy and share. You can host it on platforms like GitHub Pages or include it directly in a website, which fits perfectly with building a portfolio.\nAnother advantage is performance for smaller applications. Because everything runs locally in the browser, there is less delay when interacting with the app. This can make the experience feel smoother and more responsive.\nHowever, Shinylive does have limitations. It is not ideal for large or complex applications that require heavy computation or access to external data sources. Since everything runs in the browser, there are restrictions on memory and processing power.\nOverall, Shinylive is a strong option for lightweight, interactive applications, especially when the goal is to share insights or showcase work without needing a full backend setup."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "I’m a Business Administration student at Cal Poly Pomona with a growing focus on digital marketing and consumer behavior. I’m passionate about understanding why people make decisions and using data to uncover meaningful insights.\n\n\n\n\n\n\nI want to better understand how and why things sell in the business world, and what captures attention and sustains engagement. I’m especially interested in what draws a crowd and how to keep that audience engaged over time in a meaningful way.\nI’m interested in roles that allow me to analyze audience behavior, measure engagement, and apply those insights to improve campaign performance.\nMy goal is to contribute to campaigns where creative strategy and analytical insight work together to drive measurable results.\n\n\n\n\n\nUnderstanding of consumer behavior and decision-making processes\nDigital marketing concepts including audience targeting and engagement\nData analysis and visualization in R (tidyverse, ggplot2)\nStrong customer service experience with the ability to communicate effectively and solve problems\nProven leadership skills and ability to take initiative in team settings\nExcellent time management and ability to balance multiple responsibilities\nStrong work ethic and commitment to continuous improvement\n\n\n\n\n\nCalifornia State Polytechnic University, Pomona\nBachelor of Science in Business Administration\nConcentration: Marketing Option\nExpected Graduation: 2026"
+  },
+  {
+    "objectID": "index.html#career-aspirations",
+    "href": "index.html#career-aspirations",
+    "title": "Home",
+    "section": "",
+    "text": "I want to better understand how and why things sell in the business world, and what captures attention and sustains engagement. I’m especially interested in what draws a crowd and how to keep that audience engaged over time in a meaningful way.\nI’m interested in roles that allow me to analyze audience behavior, measure engagement, and apply those insights to improve campaign performance.\nMy goal is to contribute to campaigns where creative strategy and analytical insight work together to drive measurable results."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Home",
+    "section": "",
+    "text": "Understanding of consumer behavior and decision-making processes\nDigital marketing concepts including audience targeting and engagement\nData analysis and visualization in R (tidyverse, ggplot2)\nStrong customer service experience with the ability to communicate effectively and solve problems\nProven leadership skills and ability to take initiative in team settings\nExcellent time management and ability to balance multiple responsibilities\nStrong work ethic and commitment to continuous improvement"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Home",
+    "section": "",
+    "text": "California State Polytechnic University, Pomona\nBachelor of Science in Business Administration\nConcentration: Marketing Option\nExpected Graduation: 2026"
+  },
+  {
+    "objectID": "shiny-apps.html",
+    "href": "shiny-apps.html",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "Shiny is a framework in R that allows you to turn data analysis into an interactive web application. Instead of just creating static graphs or reports, Shiny lets users interact with the data directly through a browser. That means someone can explore the data without needing to know how to code.\n\n\n\n\n\n\n\nA Shiny app is made up of two main parts: the user interface (UI) and the server.\nThe UI is what the user actually sees. This includes things like buttons, dropdown menus, sliders, and the layout of the page.\nThe server is where all the logic happens. It takes the user’s input, processes it, and then sends back an output. So the UI and server are constantly working together to create a smooth interactive experience.\n\n\n\n\n\n\n\nInputs are how the user interacts with the app. This could be selecting something from a dropdown, typing into a text box, or adjusting a slider.\nOutputs are what the app shows in response. This could be a graph, a table, or even just text.\nSo basically, the user changes an input, and Shiny updates the output based on that change.\n\n\n\n\n\n\n\nReactivity is what makes Shiny powerful. It means that whenever a user changes an input, the app automatically updates the output.\nFor example, if a user moves a slider or picks a different option, the graph will update instantly without needing to rerun anything. This happens through functions like renderPlot() or renderText(), which allow the app to respond in real time.\n\n\n\n\n\n\n\nShiny is useful because it makes data more interactive and easier to understand. Instead of just looking at static results, users can explore the data themselves and see how different inputs affect the outcome.\nThis is especially useful in areas like marketing and consumer behavior, where understanding patterns and engagement is important. Shiny allows you to turn data into something people can actually interact with, which makes it more meaningful and easier to communicate."
+  },
+  {
+    "objectID": "shiny-apps.html#prompt-what-is-shiny",
+    "href": "shiny-apps.html#prompt-what-is-shiny",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "Shiny is a framework in R that allows you to turn data analysis into an interactive web application. Instead of just creating static graphs or reports, Shiny lets users interact with the data directly through a browser. That means someone can explore the data without needing to know how to code."
+  },
+  {
+    "objectID": "shiny-apps.html#prompt-how-does-a-shiny-app-work",
+    "href": "shiny-apps.html#prompt-how-does-a-shiny-app-work",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "A Shiny app is made up of two main parts: the user interface (UI) and the server.\nThe UI is what the user actually sees. This includes things like buttons, dropdown menus, sliders, and the layout of the page.\nThe server is where all the logic happens. It takes the user’s input, processes it, and then sends back an output. So the UI and server are constantly working together to create a smooth interactive experience."
+  },
+  {
+    "objectID": "shiny-apps.html#prompt-what-are-inputs-and-outputs-in-shiny",
+    "href": "shiny-apps.html#prompt-what-are-inputs-and-outputs-in-shiny",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "Inputs are how the user interacts with the app. This could be selecting something from a dropdown, typing into a text box, or adjusting a slider.\nOutputs are what the app shows in response. This could be a graph, a table, or even just text.\nSo basically, the user changes an input, and Shiny updates the output based on that change."
+  },
+  {
+    "objectID": "shiny-apps.html#prompt-what-is-reactivity-in-shiny",
+    "href": "shiny-apps.html#prompt-what-is-reactivity-in-shiny",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "Reactivity is what makes Shiny powerful. It means that whenever a user changes an input, the app automatically updates the output.\nFor example, if a user moves a slider or picks a different option, the graph will update instantly without needing to rerun anything. This happens through functions like renderPlot() or renderText(), which allow the app to respond in real time."
+  },
+  {
+    "objectID": "shiny-apps.html#prompt-why-is-shiny-useful",
+    "href": "shiny-apps.html#prompt-why-is-shiny-useful",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "Shiny is useful because it makes data more interactive and easier to understand. Instead of just looking at static results, users can explore the data themselves and see how different inputs affect the outcome.\nThis is especially useful in areas like marketing and consumer behavior, where understanding patterns and engagement is important. Shiny allows you to turn data into something people can actually interact with, which makes it more meaningful and easier to communicate."
+  }
+]

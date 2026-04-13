@@ -1,0 +1,12 @@
+/* css styles */
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+p {
+  font-size: 1.05rem;
+}
+
+img {
+  border-radius: 10px;
+}
