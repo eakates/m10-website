@@ -1,0 +1,21 @@
+project:
+  type: website
+
+website:
+  title: "M10 Hands-on Practice Assignment"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: dashboard.qmd
+        text: Dashboard
+      - href: shiny-apps.qmd
+        text: Shiny Apps
+      - href: shiny-live.qmd
+        text: Shinylive
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true

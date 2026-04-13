@@ -1,0 +1,17 @@
+{
+  "hash": "7a7b01be40341e0eefe87de8f1352c2b",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Global Trends Over Time\"\nformat: dashboard\n---\n\n\n::: {.cell}\n\n:::\n\n\n## Overview\n\nThis dashboard explores how global development has evolved over time using the Gapminder dataset. It highlights trends in life expectancy, economic growth, and population across the world.\n\n## Global Life Expectancy Over Time\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](dashboard_files/figure-html/unnamed-chunk-2-1.png){width=768}\n:::\n:::\n\n\n## GDP Growth Over Time \n\n\n::: {.cell}\n::: {.cell-output-display}\n![](dashboard_files/figure-html/unnamed-chunk-3-1.png){width=768}\n:::\n:::\n\n\n## Life Expectancy by Continent\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](dashboard_files/figure-html/unnamed-chunk-4-1.png){width=768}\n:::\n:::\n\n\n## Global Population Growth \n\n\n::: {.cell}\n::: {.cell-output-display}\n![](dashboard_files/figure-html/unnamed-chunk-5-1.png){width=768}\n:::\n:::\n",
+    "supporting": [
+      "dashboard_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

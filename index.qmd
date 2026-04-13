@@ -1,0 +1,54 @@
+---
+title: "Home"
+---
+
+# Elijah Kates
+
+::: columns
+
+::: column
+![](images/profile.jpeg){width=90%}
+:::
+
+::: column
+### Digital Marketing & Consumer Behavior
+
+I’m a Business Administration student at Cal Poly Pomona with a growing focus on digital marketing and consumer behavior. I’m passionate about understanding why people make decisions and using data to uncover meaningful insights.
+
+:::
+
+:::
+
+---
+
+## Career Aspirations
+
+I want to better understand how and why things sell in the business world, and what captures attention and sustains engagement. I’m especially interested in what draws a crowd and how to keep that audience engaged over time in a meaningful way.
+
+I’m interested in roles that allow me to analyze audience behavior, measure engagement, and apply those insights to improve campaign performance.
+
+My goal is to contribute to campaigns where creative strategy and analytical insight work together to drive measurable results.
+
+---
+
+## Skills
+
+- Understanding of consumer behavior and decision-making processes
+- Digital marketing concepts including audience targeting and engagement
+- Data analysis and visualization in R (tidyverse, ggplot2)
+- Strong customer service experience with the ability to communicate effectively and solve problems
+- Proven leadership skills and ability to take initiative in team settings
+- Excellent time management and ability to balance multiple responsibilities
+- Strong work ethic and commitment to continuous improvement
+
+---
+
+## Education
+
+California State Polytechnic University, Pomona  
+Bachelor of Science in Business Administration  
+Concentration: Marketing Option
+
+Expected Graduation: 2026
+
+---

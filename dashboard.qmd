@@ -1,0 +1,77 @@
+---
+title: "Global Trends Over Time"
+format: dashboard
+---
+
+```{r}
+library(tidyverse)
+library(gapminder)
+```
+
+## Overview
+
+This dashboard explores how global development has evolved over time using the Gapminder dataset. It highlights trends in life expectancy, economic growth, and population across the world.
+
+## Global Life Expectancy Over Time
+
+```{r}
+gapminder |>
+  group_by(year) |>
+  summarize(avg_lifeExp = mean(lifeExp), .groups = "drop") |>
+  ggplot(aes(x = year, y = avg_lifeExp)) +
+  geom_line(size = 1.2) +
+  labs(
+    title = "Global Life Expectancy Over Time",
+    x = "Year",
+    y = "Life Expectancy"
+  ) +
+  theme_minimal()
+```
+
+## GDP Growth Over Time 
+
+```{r}
+gapminder |>
+  group_by(year) |>
+  summarize(avg_gdp = mean(gdpPercap), .groups = "drop") |>
+  ggplot(aes(x = year, y = avg_gdp)) +
+  geom_line(size = 1.2) +
+  labs(
+    title = "GDP per Capita Over Time",
+    x = "Year",
+    y = "GDP per Capita"
+  ) +
+  theme_minimal()
+```
+
+## Life Expectancy by Continent
+
+```{r}
+gapminder |>
+  group_by(year, continent) |>
+  summarize(avg_lifeExp = mean(lifeExp), .groups = "drop") |>
+  ggplot(aes(x = year, y = avg_lifeExp, color = continent)) +
+  geom_line(size = 1.2, alpha = 0.8) +
+  labs(
+    title = "Life Expectancy by Continent",
+    x = "Year",
+    y = "Life Expectancy"
+  ) +
+  theme_minimal()
+```
+
+## Global Population Growth 
+
+```{r}
+gapminder |>
+  group_by(year) |>
+  summarize(total_pop = sum(pop), .groups = "drop") |>
+  ggplot(aes(x = year, y = total_pop)) +
+  geom_line(size = 1.2) +
+  labs(
+    title = "Global Population Growth",
+    x = "Year",
+    y = "Population"
+  ) +
+  theme_minimal()
+```

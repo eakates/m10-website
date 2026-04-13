@@ -1,0 +1,38 @@
+---
+title: "Essay on Shinylive"
+format: html
+---
+
+## Prompt: What is Shinylive?
+
+### Response
+
+Shinylive is a newer way to run Shiny applications directly in a web browser without needing a server. Instead of relying on R running somewhere in the background, everything is handled on the client side using WebAssembly. This means the app can run entirely in the user’s browser.
+
+In simpler terms, Shinylive allows you to take a Shiny app and turn it into something that behaves more like a regular website. There is no need to host it on a server or worry about backend setup, which makes it much easier to share and distribute.
+
+---
+
+## Prompt: How is Shinylive different from traditional Shiny apps?
+
+### Response
+
+The main difference between Shinylive and traditional Shiny apps comes down to where the app is running.
+
+With traditional Shiny, the app runs on a server. When a user interacts with it, their inputs are sent to the server, processed in R, and then sent back to the browser. This requires hosting, server management, and can become slower depending on traffic.
+
+Shinylive removes that dependency. Instead, the app runs fully in the browser, meaning there is no communication with a server after the page loads. This makes it faster to load, easier to share, and more flexible for simple use cases.
+
+---
+
+## Prompt: What are the advantages and disadvantages of Shinylive?
+
+### Response
+
+One of the biggest advantages of Shinylive is simplicity. Since it does not require a server, it is much easier to deploy and share. You can host it on platforms like GitHub Pages or include it directly in a website, which fits perfectly with building a portfolio.
+
+Another advantage is performance for smaller applications. Because everything runs locally in the browser, there is less delay when interacting with the app. This can make the experience feel smoother and more responsive.
+
+However, Shinylive does have limitations. It is not ideal for large or complex applications that require heavy computation or access to external data sources. Since everything runs in the browser, there are restrictions on memory and processing power.
+
+Overall, Shinylive is a strong option for lightweight, interactive applications, especially when the goal is to share insights or showcase work without needing a full backend setup.

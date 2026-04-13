@@ -1,0 +1,17 @@
+{
+  "dashboard.qmd": {
+    "dashboard.html": "875b8b17"
+  },
+  "index.qmd": {
+    "index.html": "db6f6a02"
+  },
+  "about.qmd": {
+    "about.html": "5176fb67"
+  },
+  "shiny-apps.qmd": {
+    "shiny-apps.html": "1d504d72"
+  },
+  "shinylive.qmd": {
+    "shinylive.html": "92f7d213"
+  }
+}
